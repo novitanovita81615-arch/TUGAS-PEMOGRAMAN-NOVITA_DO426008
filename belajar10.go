@@ -23,4 +23,3 @@ func main() {
 	fmt.Println("Umur:", mhs2.Umur)
 
 }
-
